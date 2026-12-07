@@ -1,4 +1,3 @@
----
 
 # 👋 Hey, I'm Sree Charan Pujari!
 
@@ -8,7 +7,6 @@
 
 Welcome to my GitHub profile! I'm a student passionate about technology, programming, and building solutions that make a difference.
 
----
 
 ## 👨‍💻 About Me
 
